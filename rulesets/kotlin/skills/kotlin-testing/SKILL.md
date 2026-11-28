@@ -20,27 +20,35 @@ class FakeUserRepository : UserRepository {
 
 ## Contract tests
 
-Every fake has a **contract**: an abstract test class run against both the fake and the real implementation, so the fake cannot drift from reality.
+Every fake has a **contract**: a test run against both the fake and the real implementation, so the fake cannot drift from reality.
+
+Write a contract as a test **interface** by strong preference (JUnit 5 runs `@Test` methods declared in an interface). Split a large contract into smaller interfaces, one per concern, and make the main contract extend them all, so each implementation picks up every concern and each concern reads on its own. Use an abstract class only when an interface would make the tests less clean, for example when the contract must hold state that each test sets up, or needs constructor parameters.
 
 ```kotlin
-abstract class UserRepositoryContract {
-    abstract fun repository(): UserRepository
+interface FindingUsersContract {
+    val repository: UserRepository
 
     @Test
     fun `finds a saved user`() {
-        val repo = repository()
         val user = aUser()
-        repo.save(user)
-        assertEquals(user, repo.findById(user.id))
+        repository.save(user)
+        assertEquals(user, repository.findById(user.id))
     }
 }
 
-class FakeUserRepositoryTest : UserRepositoryContract() {
-    override fun repository() = FakeUserRepository()
+interface PagingUsersContract {
+    val repository: UserRepository
+    // @Test methods for paging
 }
 
-class PostgresUserRepositoryTest : UserRepositoryContract() {
-    override fun repository() = PostgresUserRepository(testDatabase)
+interface UserRepositoryContract : FindingUsersContract, PagingUsersContract
+
+class FakeUserRepositoryTest : UserRepositoryContract {
+    override val repository = FakeUserRepository()
+}
+
+class PostgresUserRepositoryTest : UserRepositoryContract {
+    override val repository = PostgresUserRepository(testDatabase)
 }
 ```
 

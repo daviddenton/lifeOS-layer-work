@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-An abstract contract test for `DiscountRepository` exists and is run against the fake.
+A contract test for `DiscountRepository` exists, as an interface unless an abstract class keeps it cleaner, and is run against the fake.
