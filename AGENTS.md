@@ -17,7 +17,7 @@ Functional, immutable and self-documenting:
 
 - Immutable data and small pure functions.
 - Early returns or composition in place of nested conditionals.
-- Names and structure that explain themselves, so code carries no comments.
+- Names and structure that explain themselves. Comments say only what the code cannot: a public type's purpose in a line or two, why an overload differs from its siblings, or a decision a reader would otherwise undo.
 - Options objects in place of long positional parameter lists.
 - Collection operations (`map`, `filter`, `reduce`) in place of loops.
 - Strict typing: no escape hatches such as `any` or unchecked casts.
