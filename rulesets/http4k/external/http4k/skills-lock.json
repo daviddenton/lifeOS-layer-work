@@ -4,6 +4,7 @@
     "http4k-development": {
       "source": "http4k/agent-skills",
       "ref": "6.65.0.0-ee",
+      "commit": "7b0b42633b6f530c1fa94190a7646d4f41680ab6",
       "sourceType": "github",
       "skillPath": "plugins/http4k/skills/http4k-development/SKILL.md",
       "computedHash": "2686e548bee004978cdcccf3a17c0d4a364b250d5602dda7ad8ef9a9ed45bc29"
