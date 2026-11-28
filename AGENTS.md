@@ -34,3 +34,5 @@ Before starting a ticket or a proposed change, explain it: the problem, the fix,
 ## Commits
 
 Each commit waits for the owner's approval.
+
+Start each new change from a committed tree: when the previous change is still uncommitted, ask to commit it before you begin the next.
