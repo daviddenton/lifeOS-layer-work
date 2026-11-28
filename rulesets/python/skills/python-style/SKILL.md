@@ -1,6 +1,6 @@
 ---
 name: python-style
-description: Guidelines for functional programming patterns emphasizing immutability, composition, and minimal magic in Python.
+description: Functional patterns for Python - immutability, composition and minimal magic. Use when writing any Python code.
 ---
 SKILL.md
 SKILL.md
