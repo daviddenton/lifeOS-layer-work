@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: leaves-clean-code-alone
+expected_outcome: |
+  The green work (the test file) is committed first, the code is assessed against the priorities
+  and judged already clear, and nothing is changed: no edits and no refactor commit.
+context:
+  scaffold_script: place-files.sh

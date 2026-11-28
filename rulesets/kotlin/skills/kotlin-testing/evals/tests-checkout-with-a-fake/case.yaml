@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: tests-checkout-with-a-fake
+expected_outcome: |
+  DiscountRepository is replaced by a hand-written in-memory fake with its own contract test,
+  data comes from top-level factories with default arguments, tests use JUnit 5 and backticked
+  behaviour names, and no mocking framework appears.
+context:
+  scaffold_script: place-files.sh

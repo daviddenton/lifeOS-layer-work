@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: tests-checkout-through-factories
+expected_outcome: |
+  Tests build their data with factory functions, each test builds its own data, every branch of
+  totalPence is covered through its outcome, and the test file is named after behaviour.
+context:
+  scaffold_script: place-files.sh
