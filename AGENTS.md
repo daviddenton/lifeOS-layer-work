@@ -21,6 +21,7 @@ Functional, immutable and self-documenting:
 - Options objects in place of long positional parameter lists.
 - Collection operations (`map`, `filter`, `reduce`) in place of loops.
 - Strict typing: no escape hatches such as `any` or unchecked casts.
+- In a public API, consistency across the surface outranks "not needed yet": when one part takes a shape (parameter order, naming, how a caller reaches a service), every part like it takes the same shape. Ticket any gaps you cannot close now.
 
 ## Duplication
 
