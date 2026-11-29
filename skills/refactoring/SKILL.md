@@ -7,12 +7,12 @@ Overrides `tdd` on one point: `tdd` leaves refactoring to review, but the owner 
 
 ## Steps
 
-1. **Commit the green.** A working baseline makes the refactor safe to try and easy to revert.
+1. **Ask to commit the green.** A working baseline makes the refactor safe to try and easy to revert. Each commit waits for the owner's approval, so ask for it before you assess, and commit when they approve.
 2. **Assess** against the priorities below and decide what, if anything, to change.
 3. **Refactor**, keeping behaviour identical: every test passes unmodified and no public API is added.
-4. **Commit separately** as `refactor: <what changed>`, never mixed with a feature commit.
+4. **Ask to commit the refactor separately** as `refactor: <what changed>`, never mixed with a feature commit.
 
-Done when the assessment is stated and any refactor is committed on its own.
+Done when the assessment is stated, and each commit (the green, then any refactor on its own) is made or waits for the owner's approval.
 
 ## Priorities
 
