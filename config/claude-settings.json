@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(./gradlew:*)"
+      "Bash(./gradlew:*)",
+      "Bash(jar tf:*)",
+      "Bash(javap:*)",
+      "Bash(jps -l)"
     ]
   }
 }
