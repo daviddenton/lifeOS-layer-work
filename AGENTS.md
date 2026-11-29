@@ -1,4 +1,4 @@
-# lifeOS-layer-work
+# tackOS-layer-work
 
 How software gets built. Technology-specific rules live in Ruleset skills. For new work, the preferred language is Kotlin, tested with JUnit.
 
