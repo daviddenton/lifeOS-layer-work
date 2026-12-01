@@ -9,7 +9,7 @@ Every line of production code is written in response to a failing test: red, the
 - Tests drive through the `tdd` skill. For test data and coverage, load `testing` as well.
 - At every green step, load `refactoring` and assess before writing the next test.
 - Test behaviour through the public interface. Tests use the real schemas and types, never redefined copies.
-- A change is done when the repo's full check passes: build, every test and the linters. When a test fails, first find out whether it failed before your change, so that you know which ones are yours.
+- A change is done when the repo's full check passes: build, every test and the linters, and when every user-facing doc that describes the changed behaviour says what it now does, in the same change or a companion change to the docs repo. When a test fails, first find out whether it failed before your change, so that you know which ones are yours.
 
 ## Code style
 
