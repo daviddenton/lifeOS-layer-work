@@ -37,4 +37,4 @@ Each commit waits for the owner's approval.
 
 Start each new change from a committed tree: when the previous change is still uncommitted, ask to commit it before you begin the next.
 
-A commit to the tackOS repo or the tackos.dev repo uses [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/): `<type>(<scope>): <subject>`, with the subject in the imperative, lower case, and no full stop. Types: `feat`, `fix`, `docs`, `test`, `refactor`, `ci` and `chore`. The scope, when there is one, is the skill or area, such as `feat(sync): wire Antigravity CLI`. Commits to other repos keep their own style.
+Every commit uses [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/): `<type>(<scope>): <subject>`, with the subject in the imperative, lower case, and no full stop. Types: `feat`, `fix`, `docs`, `test`, `refactor`, `ci` and `chore`. The scope, when there is one, is the skill or area, such as `feat(sync): wire Antigravity CLI`.
