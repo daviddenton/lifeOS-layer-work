@@ -31,6 +31,10 @@ DRY means knowledge, not code. Merge code that expresses the same business conce
 
 Before starting a ticket or a proposed change, explain it: the problem, the fix, how a caller's code reads before and after, and the complexity it adds. Start when the owner says go.
 
+## Porting
+
+When a task ports features from another codebase, port each feature by default: take the good parts. Leave one out only when it conflicts with the target's principles or cannot be tested, and name the conflict.
+
 ## Commits
 
 Each commit waits for the owner's approval.
